@@ -46,9 +46,17 @@ button.front:focus-visible{outline:2px solid var(--rose);outline-offset:4px}
 .front small{color:var(--soft);font-size:12px;margin-top:6px}
 .front[aria-expanded="true"] small::after{content:" ↓"}
 .last{justify-content:center}
-.back{width:88%;margin:auto;padding:28px 24px;font-size:14.5px;line-height:1.55}
+.back{width:88%;margin:auto auto 0;padding:28px 24px;font-size:14.5px;line-height:1.55}
+.scanme{text-align:center;margin:26px 0 auto}
+.scanme .t{font-family:var(--hand);font-weight:700;font-size:27px;line-height:1.15;margin:0 0 12px}
+.scanme .t span{color:var(--rose)}
+.scanme a{display:inline-block;background:#fff;padding:8px;border-radius:10px;box-shadow:0 3px 14px rgba(60,50,40,.14);transition:transform .15s}
+.scanme a:hover{transform:translateY(-2px)}
+.scanme a:focus-visible{outline:2px solid var(--rose);outline-offset:3px}
+.scanme img{display:block;width:164px;height:164px;image-rendering:pixelated}
+.scanme small{display:block;color:var(--soft);font-size:12px;margin-top:10px}
+.foot{text-align:center;color:var(--soft);font-size:11.5px;margin-top:22px}
 .back .sig{font-family:var(--hand);font-size:23px;color:var(--rose);margin-top:10px;line-height:1.2}
-.foot{text-align:center;color:var(--soft);font-size:11.5px;margin-top:auto}
 .last:not([hidden]){animation:turn .9s cubic-bezier(.2,.7,.2,1) both;transform-origin:left center}
 @keyframes turn{from{opacity:0;transform:perspective(1200px) rotateY(-70deg)}to{opacity:1;transform:none}}
 @media (max-width:420px){ .sheet{padding:28px 20px 24px} h1{font-size:36px} ol.notes{font-size:20px} .more{font-size:20px;margin-inline:0} .fig{width:88%} button.front{width:86%} }
@@ -97,6 +105,11 @@ button.front:focus-visible{outline:2px solid var(--rose);outline-offset:4px}
     <div>If you ever want to break up with me, I get it. Really. No hard feelings and no drama.</div>
     <div style="margin-top:8px">You'd still be the person who drew every single curl by hand, and I'd still be glad I got to see it.</div>
     <div class="sig">whatever you choose,<br>I love you ♡ Aadi</div>
+  </div>
+  <div class="scanme">
+    <p class="t">before you go…<br>can you scan this? <span>♡</span></p>
+    <a href="https://king123-jpeg.github.io/for-diyu/next/" target="_blank" rel="noopener" aria-label="Open the next page"><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAxAAAAMQAQMAAACNNxG+AAAABlBMVEU6NjP////Mx6F/AAADeElEQVR42u3dy2rjQBAFUJH//+cMgxHqrrpySMCb0hGMPZZlnUVDLqV+Hd8fPw4EAoFAIBAIBAKBQCAQCAQCgUAgEIg/Ecd2nGde7/V1/fS66nrd7/H/+Do+fiAQCATi48eVF0uIbAnxSoL1ij01+vv+f22BQCAQ0/LiPNOTYr12Pbtele4hLxAIBGJ+XtTnTvWq7bFWyRZ5gUAgEE/Ji6ua6FVGrS7UFwgEAvGsvEj9E2surElw/1RK/wUCgUDMzov97N/+pTtrCwQCgZiUF22gbcmSuydTa77kQ1sgEAjEtLw4P6cMuK6t/Rbrr1JuaAsEAoGYlRdrFdFn6dVk2fs59jpjv6+2QCAQiEl5sf7FX7/r5/fUyFeqLxAIBGJuXuxPotJ8ir12SCuEpNFW2gKBQCCm5UWfe5H6wfNaIWleuLxAIBCIY3B/d0qM9dq6GuFeZ9S6Q14gEAjEtLzoa872sbT7L9O7+XoIBAIxOy/2M33kUxojlcbc9npDWyAQCMSs+iL1eqeejZ9WHqyz/bQFAoFAzMyLPTN630UdPdurDeNpEQgEYm5epHw4M6DWG6mnoz7BkhcIBAIxNS/u//rnmRVrmryb16ctEAgEYlJevNvF+10m3K0oIi8QCARial6sn1P9kZJk7/nuz6zkBQKBQEzsv0iz9mqK1DFSdSe+mhbyAoFAIKbVF2lEbEqI/ZueK3XmnrZAIBCIaXmRqo68tnmqPtKqIPICgUAgpj6PqusJnletr33c7JUg+rsRCARifn3xc3b0/u0+ttZ6IAgEAvGE+uK+P/t9b0VfO0ReIBAIxNT6ou+XV3sj+rdpjz15gUAgELPzIq8XuCZDemZV71fvqi0QCARiUl6kMbJ5pfK0VlReTUReIBAIxDH2eVSacbdWDWkf77XW6GNstQUCgUDMyos0NjatcN6rin3vPfUFAoFATK8v7ndOqrlR+y/6qiDG0yIQCMTMvKhn+9pRd/th7JnRE0hbIBAIxKy8yLVF2o01Vx39PvICgUAgjrHjo/YaIWVK+nVaO0ReIBAIxBPyIu+yV59OXXfQf4FAIBBPzYv6XRo5m+aB1xpFWyAQCMS0vMg7YPQRUXc7fqeVCOUFAoFATMuLerbulFSvuH691iX210MgEIjZefG5A4FAIBAIBAKBQCAQCAQCgUAgEAgE4lfHP8bt9ADWM2MqAAAAAElFTkSuQmCC" width="164" height="164" alt="QR code to the next page"></a>
+    <small>reading this on your phone? just tap it</small>
   </div>
   <div class="foot">made for you, one curl at a time</div>
 </section>
