@@ -34,6 +34,8 @@ ol.notes li::before{content:counter(n);position:absolute;left:2px;top:5px;width:
 ol.notes li.on{background:var(--hl)}
 .love{text-align:center;margin:22px 0 0;font-size:28px;line-height:1.25}
 .heart{color:var(--rose)}
+.more{font-size:21px;line-height:1.3;text-align:center;margin:14px 6px 0}
+.ps{font-size:19px;color:var(--rose);text-align:center;margin:10px 0 0}
 .spacer{flex:1;min-height:20px}
 .c{background:var(--card);border:1px solid var(--line);border-radius:8px;box-shadow:0 3px 14px rgba(60,50,40,.12);
   display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center}
@@ -49,7 +51,7 @@ button.front:focus-visible{outline:2px solid var(--rose);outline-offset:4px}
 .foot{text-align:center;color:var(--soft);font-size:11.5px;margin-top:auto}
 .last:not([hidden]){animation:turn .9s cubic-bezier(.2,.7,.2,1) both;transform-origin:left center}
 @keyframes turn{from{opacity:0;transform:perspective(1200px) rotateY(-70deg)}to{opacity:1;transform:none}}
-@media (max-width:420px){ .sheet{padding:28px 20px 24px} h1{font-size:36px} ol.notes{font-size:20px} .fig{width:88%} button.front{width:86%} }
+@media (max-width:420px){ .sheet{padding:28px 20px 24px} h1{font-size:36px} ol.notes{font-size:20px} .more{font-size:20px;margin-inline:0} .fig{width:88%} button.front{width:86%} }
 @media (prefers-reduced-motion:reduce){ .last:not([hidden]){animation:none} .pin,ol.notes li,button.front{transition:none} }
 </style>
 </head>
@@ -84,6 +86,8 @@ button.front:focus-visible{outline:2px solid var(--rose);outline-offset:4px}
     <div>I love this drawing.</div>
     <div>And I love you <span class="heart">♡</span></div>
   </div>
+  <p class="more hand">You locked in for 7 hours and did so much. I love it more than you can even imagine, cutie. I'm sorry I'm not good with words, but I want you to know I love it and love you, every single bit of it.</p>
+  <p class="ps hand">ps. you're so cute I can eat you</p>
   <div class="spacer"></div>
   <button class="c front" id="turn" type="button" aria-expanded="false" aria-controls="last"><span class="hand">one last thing…</span><small>tap to turn the page</small></button>
 </section>
